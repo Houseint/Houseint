@@ -8,7 +8,7 @@ Técnico em Desenvolvimento de Sistemas pela Etec Bento Quirino<br> e estudante 
 <div align="center"> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/C_(b%C3%A1sico)-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C (básico)" /> </div>
 🚀 Projeto em destaque
 📚 Studifire · meu TCC
-Link de acesso: `https://github.com/Houseint/Studifire`
+Link de acesso: https://github.com/Houseint/Studifire
 
 Aplicativo mobile de gestão de estudos com IA, que funciona offline e ajuda a organizar matérias, cronometrar sessões e revisar conteúdos.
 
